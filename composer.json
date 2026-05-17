@@ -1,0 +1,42 @@
+{
+    "name": "monkeyscloud/monkeyslegion-process",
+    "description": "Subprocess execution for MonkeysLegion v2 — async, pools, pipelines, signals, PHP 8.4 property hooks",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "MonkeysCloud Team",
+            "email": "dev@monkeys.cloud"
+        }
+    ],
+    "require": {
+        "php": "^8.4"
+    },
+    "suggest": {
+        "ext-pcntl": "For advanced signal handling and process control",
+        "ext-posix": "For advanced process group management"
+    },
+    "autoload": {
+        "psr-4": {
+            "MonkeysLegion\\Process\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "MonkeysLegion\\Process\\Tests\\": "tests/"
+        }
+    },
+    "require-dev": {
+        "phpstan/phpstan": "^2.1",
+        "phpunit/phpunit": "^11.0"
+    },
+    "extra": {
+        "branch-alias": {
+            "dev-main": "1.0-dev"
+        }
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "minimum-stability": "stable"
+}
